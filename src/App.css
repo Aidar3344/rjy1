@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #4c5866;
+  --color-muted: #85869b;
+  --color-accent: #7775fd;
+  --color-paper: #ebebeb;
+  --color-rule: #c0c0c0;
+}
+
+body {
+  @apply bg-white font-sans text-ink antialiased;
+}
